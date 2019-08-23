@@ -18,4 +18,4 @@
 
 `阅读资料：Rcore github文档，《linux内核0.11完全注释》等`
 
-`达成目标：实现rcore，梳理Linux 0.11，阅读李整理的文档`
+`达成目标：实现rcore（lab1 - lab8），梳理Linux 0.11，阅读李整理的文档`
